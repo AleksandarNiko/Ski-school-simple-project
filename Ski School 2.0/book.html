@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Now - THEWIPEOUTZONE Ski School</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <div class="container">
+            <div class="header-top">
+                <div class="logo">
+                    <div class="logo-main">THEWIPEOUTZONE</div>
+                    <div class="logo-subtitle">SM-SCHOOL</div>
+                </div>
+                <nav>
+                    <ul class="nav-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="lessons.html">Lessons</a></li>
+                        <li><a href="instructors.html">Instructors</a></li>
+                        <li><a href="index.html#pricing">Pricing</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="book.html" class="btn-nav active">Book Now</a></li>
+                    </ul>
+                    <div class="mobile-menu-btn">
+                        <i class="fas fa-bars"></i>
+                    </div>
+                </nav>
+            </div>
+            <div class="header-bottom">
+                <h2><i class="fas fa-snowflake"></i> WINTER 2026 SEASON - BOOK YOUR WIPEOUT EXPERIENCE TODAY! <i class="fas fa-snowflake"></i></h2>
+            </div>
+        </div>
+    </header>
+
+    <!-- Booking Hero -->
+    <section class="page-hero">
+        <div class="container">
+            <div class="page-hero-content">
+                <h1>BOOK YOUR WIPEOUT ADVENTURE</h1>
+                <p>Ready to transform falls into skills? Secure your spot with our easy booking system.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Steps -->
+    <section class="booking-steps">
+        <div class="container">
+            <div class="section-header">
+                <h2>3 SIMPLE STEPS TO YOUR FIRST WIPEOUT</h2>
+                <p>Our booking process is as smooth as fresh corduroy.</p>
+            </div>
+            
+            <div class="steps-container">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>CHOOSE YOUR PROGRAM</h3>
+                        <p>Select from our range of lessons based on your age, skill level, and goals.</p>
+                    </div>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>SELECT DATE & TIME</h3>
+                        <p>Pick from available slots that work with your mountain schedule.</p>
+                    </div>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>COMPLETE WAIVER & PAY</h3>
+                        <p>Review safety information and secure your spot with payment.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Form -->
+    <section class="booking-section">
+        <div class="container">
+            <div class="booking-container">
+                <div class="booking-form-container">
+                    <h2>BOOK YOUR LESSON</h2>
+                    
+                    <form class="booking-form">
+                        <div class="form-section">
+                            <h3><i class="fas fa-user"></i> PARTICIPANT INFORMATION</h3>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="b-name">Full Name *</label>
+                                    <input type="text" id="b-name" name="name" required>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="b-email">Email *</label>
+                                    <input type="email" id="b-email" name="email" required>
+                                </div>
+                            </div>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="b-phone">Phone *</label>
+                                    <input type="tel" id="b-phone" name="phone" required>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="b-age">Age *</label>
+                                    <input type="number" id="b-age" name="age" min="4" max="80" required>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="form-section">
+                            <h3><i class="fas fa-skiing"></i> LESSON DETAILS</h3>
+                            <div class="form-group">
+                                <label for="b-program">Program Type *</label>
+                                <select id="b-program" name="program" required>
+                                    <option value="">Select a program</option>
+                                    <option value="first-wipeout">First Wipeout (Beginner)</option>
+                                    <option value="wipeout-warrior">Wipeout Warrior (Intermediate)</option>
+                                    <option value="wipeout-master">Wipeout Master (Advanced)</option>
+                                    <option value="kids-zone">Kids Wipeout Zone (4-12)</option>
+                                    <option value="snowboard">Snowboard Program</option>
+                                    <option value="private">Private Lesson</option>
+                                    <option value="group">Group Session</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="b-date">Preferred Date *</label>
+                                    <input type="date" id="b-date" name="date" required min="2025-11-15" max="2026-04-15">
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="b-time">Preferred Time *</label>
+                                    <select id="b-time" name="time" required>
+                                        <option value="">Select time</option>
+                                        <option value="9:00">9:00 AM</option>
+                                        <option value="10:30">10:30 AM</option>
+                                        <option value="13:30">1:30 PM</option>
+                                        <option value="15:00">3:00 PM</option>
+                                        <option value="flexible">Flexible/Private</option>
+                                    </select>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="b-skill">Current Skill Level *</label>
+                                <select id="b-skill" name="skill" required>
+                                    <option value="">Select your level</option>
+                                    <option value="never">Never skied/snowboarded</option>
+                                    <option value="beginner">Beginner (Can stop/turn on greens)</option>
+                                    <option value="intermediate">Intermediate (Comfortable on blues)</option>
+                                    <option value="advanced">Advanced (Seek blacks/off-piste)</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="b-goals">Your Goals for This Lesson</label>
+                                <textarea id="b-goals" name="goals" rows="3" placeholder="What do you hope to achieve? Any specific skills you want to focus on?"></textarea>
+                            </div>
+                        </div>
+                        
+                        <div class="form-section">
+                            <h3><i class="fas fa-cogs"></i> ADDITIONAL OPTIONS</h3>
+                            <div class="checkbox-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="gear-rental">
+                                    <span>Add Equipment Rental ($25)</span>
+                                </label>
+                                
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="lift-pass">
+                                    <span>Add Lift Pass ($40)</span>
+                                </label>
+                                
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="video-analysis">
+                                    <span>Add Advanced Video Analysis ($15)</span>
+                                </label>
+                                
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="hot-chocolate">
+                                    <span>Include "Wipeout Recovery" Hot Chocolate (Free!)</span>
+                                </label>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="b-group">Group Size (if booking for multiple)</label>
+                                <select id="b-group" name="group">
+                                    <option value="1">1 person (just me)</option>
+                                    <option value="2">2 people</option>
+                                    <option value="3">3 people</option>
+                                    <option value="4">4 people</option>
+                                    <option value="5">5+ people (contact us)</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="form-section">
+                            <h3><i class="fas fa-file-contract"></i> SAFETY & PAYMENT</h3>
+                            <div class="form-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" required>
+                                    <span>I have read and agree to the <a href="#" class="text-link">Wipeout Waiver</a> *</span>
+                                </label>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" required>
+                                    <span>I understand skiing/snowboarding involves risk of injury from falls *</span>
+                                </label>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="b-payment">Payment Method *</label>
+                                <select id="b-payment" name="payment" required>
+                                    <option value="">Select payment method</option>
+                                    <option value="credit">Credit Card</option>
+                                    <option value="paypal">PayPal</option>
+                                    <option value="later">Pay at Resort</option>
+                                </select>
+                            </div>
+                            
+                            <div class="price-summary">
+                                <h4>ESTIMATED TOTAL: <span class="estimated-price">$99</span></h4>
+                                <p class="price-note">Final price may vary based on selections. You'll receive a confirmation email with exact total.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="form-submit">
+                            <button type="submit" class="btn btn-primary btn-large">Complete Booking</button>
+                            <p class="form-note">By clicking "Complete Booking", you agree to our terms and understand that charges will be applied based on your selections.</p>
+                        </div>
+                    </form>
+                </div>
+                
+                <div class="booking-sidebar">
+                    <div class="sidebar-card">
+                        <h3><i class="fas fa-clock"></i> NEED HELP BOOKING?</h3>
+                        <p>Our team is here to assist you:</p>
+                        <ul class="sidebar-list">
+                            <li><i class="fas fa-phone"></i> Call: (555) 123-WIPE</li>
+                            <li><i class="fas fa-comment"></i> Text: (555) 987-FALL</li>
+                            <li><i class="fas fa-envelope"></i> Email: book@thewipeoutzone.com</li>
+                        </ul>
+                        <p>Office Hours: 7AM-6PM Daily</p>
+                    </div>
+                    
+                    <div class="sidebar-card">
+                        <h3><i class="fas fa-exclamation-triangle"></i> IMPORTANT NOTES</h3>
+                        <ul class="sidebar-list">
+                            <li><i class="fas fa-snowflake"></i> Book at least 48 hours in advance</li>
+                            <li><i class="fas fa-user-check"></i> Arrive 30 minutes before lesson</li>
+                            <li><i class="fas fa-undo"></i> 48-hour cancellation policy</li>
+                            <li><i class="fas fa-sun"></i> Weather guarantee: reschedule if unsafe</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="sidebar-card">
+                        <h3><i class="fas fa-gift"></i> GIFT CERTIFICATES</h3>
+                        <p>Give the gift of wipeouts! Purchase a gift certificate for any amount.</p>
+                        <a href="#" class="btn btn-secondary">Buy Gift Card</a>
+                    </div>
+                    
+                    <div class="sidebar-card">
+                        <h3><i class="fas fa-calendar-check"></i> POPULAR DATES</h3>
+                        <p>These dates fill up quickly:</p>
+                        <ul class="sidebar-list">
+                            <li>December 20-31 (Holiday Period)</li>
+                            <li>January 18-20 (MLK Weekend)</li>
+                            <li>February 15-23 (President's Week)</li>
+                            <li>March 15-30 (Spring Break)</li>
+                        </ul>
+                        <p class="sidebar-note">Book early for these peak periods!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Confirmation Modal (Hidden by default) -->
+    <div class="confirmation-modal" id="confirmationModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2><i class="fas fa-check-circle"></i> BOOKING CONFIRMED!</h2>
+                <button class="modal-close">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p>Thank you for booking with THEWIPEOUTZONE SM-SCHOOL!</p>
+                <div class="confirmation-details">
+                    <p><strong>Confirmation #:</strong> WZ2026-8492</p>
+                    <p><strong>Next Steps:</strong></p>
+                    <ol>
+                        <li>Check your email for confirmation details</li>
+                        <li>Review the Wipeout Waiver</li>
+                        <li>Arrive 30 minutes before your lesson</li>
+                        <li>Bring photo ID and appropriate clothing</li>
+                    </ol>
+                </div>
+                <p>We can't wait to help you turn wipeouts into skills!</p>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-primary" id="closeModal">Done</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section logo-section">
+                    <div class="footer-logo">THEWIPEOUTZONE</div>
+                    <div class="footer-subtitle">SM-SCHOOL</div>
+                    <p class="footer-tagline">Where every fall is forward progress.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>LEARN WITH US</h4>
+                    <ul class="footer-links">
+                        <li><a href="lessons.html">Ski Lessons</a></li>
+                        <li><a href="lessons.html">Snowboard Programs</a></li>
+                        <li><a href="lessons.html">Kids Wipeout Zone</a></li>
+                        <li><a href="lessons.html">Private Coaching</a></li>
+                        <li><a href="lessons.html">Group Sessions</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>RESOURCES</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Wipeout Safety Guide</a></li>
+                        <li><a href="#">Slope Conditions</a></li>
+                        <li><a href="#">Gear Rental</a></li>
+                        <li><a href="#">Wipeout FAQ</a></li>
+                        <li><a href="#">Wipeout Stories</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section newsletter">
+                    <h4>JOIN THE ZONE</h4>
+                    <p>Get wipeout tips, snow reports, and exclusive offers</p>
+                    <form class="subscribe-form">
+                        <input type="email" placeholder="Your email address" required>
+                        <button type="submit" class="btn btn-primary">Subscribe</button>
+                    </form>
+                    <p class="form-note">By subscribing you agree to receive emails from THEWIPEOUTZONE. We respect your privacy.</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="copyright">
+                    <p>&copy; 2026 THEWIPEOUTZONE SM-SCHOOL. All rights reserved. Wipeout responsibly.</p>
+                </div>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Wipeout Waiver</a>
+                    <a href="contact.html">Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
